@@ -1,0 +1,278 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #333;
+  text-align: center;
+  padding: 20px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: white;
+  font-size: 2.8rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  font-weight: 300;
+}
+
+table {
+  width: 90%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 
+    0 10px 30px rgba(0,0,0,0.2),
+    0 6px 10px rgba(0,0,0,0.1);
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+table:hover {
+  transform: translateY(-5px);
+  box-shadow: 
+    0 15px 40px rgba(0,0,0,0.25),
+    0 8px 15px rgba(0,0,0,0.15);
+}
+
+thead {
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  color: white;
+}
+
+th {
+  padding: 20px 15px;
+  border: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+th:hover {
+  background: linear-gradient(135deg, #34495e, #2c3e50);
+  transform: scale(1.05);
+}
+
+
+th:nth-child(3) { 
+  background: linear-gradient(135deg, #FFD700, #D4AF37);
+}
+
+th:nth-child(4) { 
+  background: linear-gradient(135deg, #C0C0C0, #A8A8A8);
+}
+
+th:nth-child(5) { 
+  background: linear-gradient(135deg, #CD7F32, #B08D57);
+}
+
+th:nth-child(6) { 
+  background: linear-gradient(135deg, #27ae60, #2ecc71);
+}
+
+
+td {
+  padding: 18px 15px;
+  border: none;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 1.05rem;
+  transition: all 0.3s ease;
+}
+
+
+tbody tr:nth-child(even) {
+  background: linear-gradient(to right, #f8f9fa, #ffffff);
+}
+
+
+tbody tr:hover {
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  transform: scale(1.02);
+  box-shadow: 0 4px 15px rgba(33, 150, 243, 0.2);
+}
+
+
+td:first-child {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #2c3e50;
+  background: rgba(52, 152, 219, 0.1);
+  border-right: 2px solid #3498db;
+}
+
+
+tr:nth-child(1) td:first-child {
+  background: linear-gradient(135deg, #FFD700, #F39C12);
+  color: white;
+  font-size: 1.3rem;
+}
+
+tr:nth-child(2) td:first-child {
+  background: linear-gradient(135deg, #C0C0C0, #95a5a6);
+  color: white;
+  font-size: 1.3rem;
+}
+
+tr:nth-child(3) td:first-child {
+  background: linear-gradient(135deg, #CD7F32, #E67E22);
+  color: white;
+  font-size: 1.3rem;
+}
+
+
+td:nth-child(3) { 
+  color: #D4AF37;
+  font-weight: bold;
+  font-size: 1.3rem;
+  text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+}
+
+td:nth-child(4) { 
+  color: #C0C0C0;
+  font-weight: bold;
+  font-size: 1.3rem;
+  text-shadow: 0 0 10px rgba(192, 192, 192, 0.3);
+}
+
+td:nth-child(5) { 
+  color: #CD7F32;
+  font-weight: bold;
+  font-size: 1.3rem;
+  text-shadow: 0 0 10px rgba(205, 127, 50, 0.3);
+}
+
+td:nth-child(6) { 
+  color: #27ae60;
+  font-weight: bold;
+  font-size: 1.3rem;
+  background: rgba(39, 174, 96, 0.1);
+  border-left: 2px solid #27ae60;
+}
+
+
+.country-flag {
+  width: 30px;
+  height: 20px;
+  margin-right: 10px;
+  vertical-align: middle;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.country-flag:hover {
+  transform: scale(1.2);
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+table {
+  animation: fadeIn 0.8s ease-out;
+}
+
+
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+  
+  table {
+    width: 95%;
+    font-size: 0.9rem;
+  }
+  
+  th, td {
+    padding: 12px 8px;
+  }
+  
+  h1 {
+    font-size: 2rem;
+  }
+  
+  .country-flag {
+    width: 25px;
+    height: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+  
+  th, td {
+    padding: 10px 6px;
+    font-size: 0.8rem;
+  }
+  
+  h1 {
+    font-size: 1.6rem;
+  }
+}
+
+
+td:nth-child(3):hover,
+td:nth-child(4):hover,
+td:nth-child(5):hover {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+
+
+.footer {
+  margin-top: 40px;
+  color: white;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.footer-content p {
+  margin: 5px 0;
+}
+
+img {
+   
+    display: block;
+    margin: 30px auto;     
+    width: 250px;
+    height: auto;
+    padding: 10px;
+    border-radius: 8px;    
+}
